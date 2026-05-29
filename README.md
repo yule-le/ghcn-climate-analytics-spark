@@ -18,17 +18,6 @@ Large observational datasets introduce practical challenges in volume, metadata 
 - Produced a smoothed New Zealand temperature trend analysis from station observations
 - Built a country-level rainfall visualization covering `182` countries in `2023`
 
-## Skills Demonstrated
-
-- Processed and aggregated large-scale climate observations with PySpark across a workflow covering `3.1B+` records
-- Designed schemas and metadata enrichment logic across `stations`, `countries`, `states`, and `inventory` datasets
-- Built an enriched station-level dataset by combining reference tables, operational time windows, and element coverage features
-- Evaluated Spark execution behavior through partitions, tasks, stages, compression splitability, and join strategy choices
-- Validated data completeness using more efficient anti-join logic instead of heavier full-join checks
-- Performed time-series analysis to summarize long-term `TMIN` and `TMAX` behavior in New Zealand
-- Performed country-level rainfall analysis across `182` countries for `2023`
-- Communicated results through reproducible visual analytics outputs rather than raw tables or notebook dumps
-
 ## Example Outputs & Insights
 
 ## Dataset Growth Over Time
