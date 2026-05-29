@@ -1,0 +1,6 @@
+# Representative dependencies for the analysis and visualization workflow
+pyspark
+numpy
+pandas
+matplotlib
+geopandas
