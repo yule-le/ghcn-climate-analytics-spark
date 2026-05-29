@@ -1,8 +1,8 @@
 # Large-Scale Climate Analytics with PySpark
 
-This project analyzes the Global Historical Climatology Network Daily (GHCN-Daily) dataset as a big-data climate analytics workflow built around PySpark, metadata enrichment, and visual analysis. The project works with a reported `99GB+` raw data footprint, `3.1B+` observations, and roughly `128K` weather stations to transform large climate records into structured analytical outputs.
+This project analyzes the Global Historical Climatology Network Daily (GHCN-Daily) dataset using PySpark, processing over `99GB` of climate data and `3.1B+` observations across approximately `128K` weather stations worldwide.
 
-The workflow combines distributed processing, station-level metadata engineering, and analytical visualization to produce outputs including dataset growth analysis, station coverage summaries, New Zealand temperature trends, and a `182`-country rainfall view for `2023`.
+The workflow combines metadata enrichment, distributed processing, and visual analytics to generate station-level, regional, and global climate insights, including temperature trend analysis and rainfall mapping.
 
 ## Why This Project Matters
 
